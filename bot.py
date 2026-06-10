@@ -112,7 +112,7 @@ def add_event(events):
     
     conflict = check_conflict(events, date, start_time, duration)
     if conflict:
-        print(f"\n⚠️ ПОПЕРЕДЖЕННЯ: Виявлено конфлікт часу з подією '{conflict['name']}' ({conflict['start_time']})!")
+        print(f"\n ПОПЕРЕДЖЕННЯ: Виявлено конфлікт часу з подією '{conflict['name']}' ({conflict['start_time']})!")
         confirm = input("Все одно додати цю подію? (так/ні): ").strip().lower()
         if confirm != "так":
             print("Додавання події скасовано.")
@@ -281,7 +281,7 @@ def edit_event(events):
    
     conflict = check_conflict(events, new_date, new_time, new_duration, skip_index=idx)
     if conflict:
-        print(f"\n⚠️ ПОПЕРЕДЖЕННЯ: Зміни створюють конфлікт з подією '{conflict['name']}' ({conflict['start_time']})!")
+        print(f"\n ПОПЕРЕДЖЕННЯ: Зміни створюють конфлікт з подією '{conflict['name']}' ({conflict['start_time']})!")
         confirm = input("Все одно зберегти зміни? (так/ні): ").strip().lower()
         if confirm != "так":
             print("Редагування скасовано.")
